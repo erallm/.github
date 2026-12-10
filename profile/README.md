@@ -24,6 +24,6 @@
 | [**Qwen4-35B-A3B-EraLLM-4.2bpw**](https://huggingface.co/erallm-dev/Qwen4-35B-A3B-EraLLM-4.2bpw) | 27.85 GiB | 0.049016 | RTX 4090 · Mac >32 GB |
 | [**Qwen4-35B-A3B-EraLLM-3.3bpw**](https://huggingface.co/erallm-dev/Qwen4-35B-A3B-EraLLM-3.3bpw) | 21.70 GiB | 0.079905 | RTX 4090 · Mac ≥32 GB |
 
-**Code:** [erallm/erallm](https://github.com/erallm/erallm) · **Site:** [erallm.dev](https://erallm.dev) · **Checkpoints:** [huggingface.co/erallm-dev](https://huggingface.co/erallm-dev) · **Packages:** [crates.io](https://crates.io/crates/erallm) · [PyPI](https://pypi.org/project/erallm/) · [v0.1.1](https://github.com/erallm/erallm/releases/tag/v0.1.1) · Apache-2.0
+**Code:** [erallm/erallm](https://github.com/erallm/erallm) · **Site:** [erallm.dev](https://erallm.dev) · **Checkpoints:** [huggingface.co/erallm-dev](https://huggingface.co/erallm-dev) · **Packages:** [crates.io](https://crates.io/crates/erallm) · [PyPI](https://pypi.org/project/erallm/) · [v0.1.2](https://github.com/erallm/erallm/releases/tag/v0.1.2) · Apache-2.0
 
 <sub>KL over 530k tokens against BF16. RTX 4090 decode at a 512-token prompt. Task accuracy (EvalScope 1.15.1) pending.</sub>
